@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Maxwell
 
-<!--
-**MAXWELL2120/MAXWELL2120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie developer turning dense reference tables, tariff rules, and hardware specs into fast, zero-login web calculators.
 
-Here are some ideas to get you started:
+#### Tech Stack
+- **Frontend & SSG:** Astro, TypeScript, React Islands, Tailwind CSS
+- **Testing & Data:** Vitest, schema-validated JSON datasets, deterministic client-side math
+- **Edge & Infra:** Cloudflare Workers Static Assets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Build Principles
+- **100% in-browser execution:** Instant answers without account walls or server round-trips.
+- **Focused utility:** Clean, fast-loading pages built to answer one specific calculation well.
+
+*Note: Production web applications and data pipelines are maintained in private repositories.*
